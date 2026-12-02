@@ -1,0 +1,8 @@
+.DS_Store
+*.py[cod]
+__pycache__/
+/upstream/
+/build/
+/dist/
+/.venv/
+venv/

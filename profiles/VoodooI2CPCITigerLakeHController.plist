@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>VoodooI2CPCITigerLakeHController</key>
+  <dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.alexandred.VoodooI2C</string>
+    <key>I2CClkRate</key>
+    <integer>133000000</integer>
+    <key>I2CSdaHoldTimeNs</key>
+    <integer>42</integer>
+    <key>I2CSdaFallingTimeNs</key>
+    <integer>171</integer>
+    <key>I2CSclFallingTimeNs</key>
+    <integer>208</integer>
+    <key>IOClass</key>
+    <string>VoodooI2CPCIController</string>
+    <key>IOPCIMatch</key>
+    <string>0x43e88086&amp;0xFFFCFFFF</string>
+    <key>IOProbeScore</key>
+    <integer>9999</integer>
+    <key>IOProviderClass</key>
+    <string>IOPCIDevice</string>
+  </dict>
+</dict>
+</plist>

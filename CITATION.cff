@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use or adapt this project, please cite the repository and the release version."
+title: "Lenovo Legion Tiger Lake-H I2C Enablement"
+version: 0.1.0
+date-released: 2026-12-02
+type: software
+license: MIT
+keywords:
+  - Hackintosh
+  - OpenCore
+  - VoodooI2C
+  - Tiger Lake-H
+  - Synaptics
+  - I2C-HID

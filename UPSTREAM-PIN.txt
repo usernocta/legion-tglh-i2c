@@ -1,0 +1,18 @@
+VoodooI2C repository: https://github.com/VoodooI2C/VoodooI2C.git
+VoodooI2C commit: 3e30404d201626a322660dd13e6902805035ea2c
+Commit date: 2026-12-01T02:06:01Z
+
+Pinned submodule commits in this tree:
+- Dependencies/VoodooGPIO: d415406ecf25b5e322d3db9a4abab5719106fac1
+- VoodooI2C Satellites/VoodooI2CHID: 27277936bc16c215ae7f9b31e76e3231778d04bd
+- VoodooI2C Satellites/VoodooI2CELAN: 60a1f9e59506bd769e0ad64a2e2423e29491c376
+- VoodooI2C Satellites/VoodooI2CSynaptics: e9b3a2ea56958e994ca35ddfef69f284fb540220
+- VoodooI2C Satellites/VoodooI2CFTE: d5085383ef1258150d2cb4fa80057ce25da390d0
+- VoodooI2C Satellites/VoodooI2CAtmelMXT: 0fa597583fd1061aae763c3d40d1078f5eff46ab
+
+MacKernelSDK repository: https://github.com/acidanthera/MacKernelSDK.git
+MacKernelSDK commit: 3f750085caa17ec3a7880f11c11bf4f48cd6a164
+
+VoodooInput bootstrap script pinned at:
+https://github.com/acidanthera/VoodooInput/blob/d897813718c2ef9ad143b6a86240fe52dcb1693e/VoodooInput/Scripts/bootstrap.sh
+The upstream bootstrap selects the official prebuilt release SDK at bootstrap time; that release artifact is a separate dependency.

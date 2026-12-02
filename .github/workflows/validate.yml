@@ -1,0 +1,26 @@
+name: Validate source package
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Run PCI family tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Check shell script syntax
+        run: bash -n scripts/prepare_upstream.sh scripts/build_release.sh scripts/publish_github.sh
+      - name: Compile Python helpers
+        run: python3 -m py_compile scripts/*.py tests/*.py
