@@ -66,10 +66,11 @@ for binary in \
     echo "Missing kext executable: $binary" >&2
     exit 6
   fi
-  lipo -verify_arch x86_64 "$binary" >/dev/null
+  # Apple's lipo syntax expects the input file before the verification operation.
+  lipo "$binary" -verify_arch x86_64 >/dev/null
 done
 
 /usr/libexec/PlistBuddy -c 'Print :IOKitPersonalities:VoodooI2CPCITigerLakeHController:IOPCIMatch' \
   "$ROOT/build/Products/VoodooI2C.kext/Contents/Info.plist"
 printf "\nBuild products: %s\n" "$ROOT/build/Products"
-echo "This is an unsigned test build and is not hardware-validated. Do not overwrite the working EFI without a full backup."
+echo "This is an unsigned test build. Keep a full EFI backup before testing it on hardware."
